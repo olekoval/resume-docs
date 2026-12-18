@@ -6,6 +6,7 @@ env/
 # Кеш та згенерований сайт Zensical / MkDocs
 site/
 .cache/
+.ipynb_checkpoints/
 
 # Системні файли Python
 __pycache__/
