@@ -1,0 +1,28 @@
+# Віртуальне середовище Poetry (якщо створюється всередині проєкту)
+.venv/
+venv/
+env/
+
+# Кеш та згенерований сайт Zensical / MkDocs
+site/
+.cache/
+
+# Системні файли Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Змінні середовища та секрети
+.env
+.env.*
+
+# Налаштування редакторів / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Тимчасові файли Windows
+Thumbs.db
+Desktop.ini
