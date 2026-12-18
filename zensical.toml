@@ -1,13 +1,13 @@
 [project]
-site_url = "https://www.example.com/"
+site_url = "https://olekoval.github.io/resume-docs/"
 site_name = "Resume Docs"
 # site_description = "Your project description"
 # site_author = "Your name"
 
 # copyright = "Copyright &copy; 2026 Your name"
 
-# repo_url = "https://github.com/user/repo"
-# repo_name = "user/repo"
+# repo_url = "https://github.com/olekoval/resume-docs"
+# repo_name = "olekoval/resume-docs"
 # edit_uri = "edit/main/docs/"
 
 nav = [
@@ -25,7 +25,7 @@ nav = [
 # variant = "classic"
 # custom_dir = "overrides"
 # favicon = "images/favicon.png"
-language = "en"
+language = "uk"
 features = [
   "announce.dismiss",
   # "content.action.edit",
